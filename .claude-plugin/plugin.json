@@ -1,0 +1,16 @@
+{
+  "name": "sales-development-representative-agent",
+  "description": "An AI sales development representative. Researches target companies from public sources within a fixed budget, scores them against your ideal customer, turns warm signals into account rows and drafts short first messages and follow-ups for a person to send. Cold copy follows a four-block body, an opening matched to each prospect's public track record and a slow-reveal sequence where every touch adds one new point. Use it when you build a prospect list, qualify inbound sign-ups or need first-touch emails that are specific and true.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/sales-development-representative-agent",
+  "repository": "https://github.com/bhaweshtibrewal/sales-development-representative-agent",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sales",
+    "agent skill",
+    "xtarvrse"
+  ]
+}

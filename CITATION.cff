@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Sales Development Representative Agent"
+abstract: "Sales Development Representative Agent: AI SDR agent. It researches companies from public sources within a fixed budget, scores fit with evidence and drafts short specific first messages for a person to send. Works in Claude Code and any agent that reads AGENTS.md. Free and open source under Apache-2.0."
+authors:
+  - given-names: "Bhawesh"
+    family-names: "Tibrewal"
+repository-code: "https://github.com/bhaweshtibrewal/sales-development-representative-agent"
+url: "https://github.com/bhaweshtibrewal/xtarvrse-skills"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-30
+keywords:
+  - "AI SDR agent"
+  - "account research"
+  - "lead scoring"
+  - "cold outreach drafts"
+  - "prospect research"
+  - "personalised first message"
+  - "Claude Code skill for sales"
+  - "AI agent skill"
+  - "Agent Skills format"
+  - "Claude skill"
+  - "Claude Code skill"
+  - "ChatGPT skill"
+  - "Gemini skill"
+  - "Codex skill"
+  - "AGENTS.md"

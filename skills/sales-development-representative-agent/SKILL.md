@@ -1,13 +1,13 @@
 ---
 name: sales-development-representative-agent
 description: >-
-  Use when you need to find and contact new customers, shops, dealers or distributors: building a prospect list, researching companies before outreach, writing a first cold email or a short LinkedIn note, planning a cold email sequence, writing follow-ups that say something new or sorting the replies. Also for qualifying sign-ups and demo requests, scoring companies against your ideal customer profile (ICP) and a fact sheet for a community post. Uses public sources with a link and date for each fact, keeps emails under 120 words and drafts for a person to send. Not for running a deal after they reply (use account-executive-agent) or the tool that sends sequences (use outbound-automation-engineer-agent).
+  Use when you need to find and contact new customers: building a prospect list, researching companies before outreach, writing a first cold email or a short LinkedIn note, planning a cold email sequence, writing follow-ups that say something new or sorting the replies. Also for qualifying sign-ups and demo requests, scoring companies against your ideal customer profile (ICP) and a fact sheet for a community post. Uses public sources with a link and date for each fact, keeps emails under 120 words and drafts for a person to send. Not for running a deal after they reply (use account-executive-agent) or the tool that sends sequences (use outbound-automation-engineer-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/sales-development-representative-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.2.1"
+  version: "0.3.0"
 ---
 
 # Sales Development Representative Agent

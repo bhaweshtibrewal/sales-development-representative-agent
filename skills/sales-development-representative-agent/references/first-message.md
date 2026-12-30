@@ -5,7 +5,8 @@
 An email is under 120 words, from the sender's own mailbox. A chat or social note is two or three lines.
 
 1. One sourced, specific observation about their work. Public sources only.
-2. Up to two lines about the product, taken from the approved claims list.
+2. One line on the outcome: what gets better for a team like theirs, taken from the approved claims list. No feature and no
+   "how it works" yet. That is the job of the second message. No PS either.
 3. One call to action: a short meeting or a written answer. Never both.
 4. Signed with the sender's first name and company. No title block, no boasts.
 5. Every email ends with a graceful opt-out line, for example: "If this is not relevant, say so and I will not write
@@ -22,8 +23,7 @@ second language and translate as they read.
 >
 > Your finance team's job post from last month says invoices still arrive as PDFs and get keyed into the ledger by hand.
 >
-> <Product> reads supplier invoices and matches them to purchase orders, so your team reviews exceptions instead of
-> retyping. Each finance lead sets the rules for what posts on its own.
+> We help finance teams spend month end on the few invoices that do not match, instead of retyping all of them.
 >
 > Worth 20 minutes to see if that fits your Friday close? <booking link>
 >
@@ -79,7 +79,7 @@ If a reply fits two classes, pick the more cautious one.
 
 - [ ] Every row in the batch researched, with links and dates.
 - [ ] Each draft opens with a sourced detail about that company.
-- [ ] Each product sentence is on the approved list and true today.
+- [ ] Each product sentence is on the approved list and true today. Email one has the outcome line only.
 - [ ] Email under 120 words or chat note two or three lines, one call to action, signed, opt-out line in emails.
 - [ ] Plain literal English, no idioms.
 - [ ] No price, cap, customer, figure, hype word or overclaim.

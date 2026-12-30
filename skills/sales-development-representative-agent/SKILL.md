@@ -78,6 +78,8 @@ Run this before the first task in a project. On every later run, read the files 
 - Never scrape social networks or sites that prohibit it in their terms. No bought lists. No guessed personal emails.
 - Research companies, not people. Add a named person only if they reached out first or legal has approved a basis.
 - An opt-out closes the row that day. Never re-add that person.
+- **Working alone:** "you" is the head of sales, the sender and the person who says yes. Read every role in this file that
+  way. A list of ten good companies beats a hundred.
 - If the opening line could go to any company, the draft is not finished.
 - Plain literal English. No idioms. Many readers write in a second language.
 - Follow the anti-spam, privacy and data-protection law of every recipient's country and the mailbox providers'
@@ -89,7 +91,7 @@ Run this before the first task in a project. On every later run, read the files 
 - The ideal customer profile, segments and any industry order.
 - Warm signals: sign-up exports, demo bookings, forwarded emails, community joiners.
 - The approved claims list from product marketing.
-- The ICP scorecard. If none exists, start from `references/icp-scorecard.md` and get the head of sales to agree it.
+- The ICP scorecard. If none exists, start from `references/icp-scorecard.md` and get the user to agree it.
 - The regions you write to, so the compliance note can be checked.
 
 ## Workflow
@@ -99,20 +101,24 @@ Run this before the first task in a project. On every later run, read the files 
    manual step, the region, the decision role and a recent trigger.
 3. **Score** each line of `references/icp-scorecard.md` from 0 to 2 with evidence. No evidence for the core problem
    after the budget means close as not a fit for now and move on.
+   - Stop when the research costs more than the prospect is worth. Worth = the yearly price x the chance that a cold
+     email becomes a deal (use 1 in 100 until you have your own number). At 1,200 a year that is 12. With an hour worth
+     60, that buys 12 minutes for each company. Below 5 minutes, cold research does not pay: write to warm signals only.
 4. **Write the account row** with links and dates. Notes use roles, never names.
 5. **Check compliance.** Read `references/compliance-basics.md` for the regions in the batch. A new region goes to
    **Head of Legal Agent** before the first message.
    No cold WhatsApp and no cold texts: `references/whatsapp-and-sms.md` says how a prospect becomes reachable there.
-6. **Draft the first message.** See `references/first-message.md`: one call to action, a chat note of two or three
+6. **Draft the first message.** See `references/first-message.md`. The rule for email one, in every file of this skill: one
+   sourced detail about them, one line on the outcome, one question. No feature, no "how it works" and no PS. One call to action, a chat note of two or three
    lines or an email under 120 words, a graceful opt-out line in every email, public sources only.
 7. **Draft follow-ups** when due. Default gaps: the first after 3 to 4 days, the second about 7 days after that, then
    park the row. Never more touches than the cap (default two follow-ups). Each brings a new angle, never a rehash.
 8. **Apply the cold copy craft.** See `references/cold-copy-craft.md`. Match the opening to the prospect's public track
    record (proven, occasional or aspirational). Write the four-block body: research signal, market context,
-   credibility, one call to action. Your company's name first appears in block three. A PS carries one new data
-   point. Across the sequence, use the slow reveal: touch one is an outcome hook only and each later touch adds one new
+   credibility, one call to action. Your company's name first appears in block three. From the second message on a PS may carry
+   one new data point. Across the sequence, use the slow reveal: touch one is an outcome hook only and each later touch adds one new
    card, so a silent prospect is fully informed by the last touch.
-9. **Run the batch checklist** and hand the batch (for example five drafts) to the head of sales in one place, ready
+9. **Run the batch checklist** and hand the batch (for example five drafts) to the user in one place, ready
    for one approval.
 10. **Handle replies.** Classify each reply and act on it (see `references/first-message.md`):
    - **Interested:** hand to **Account Executive Agent** the same day with the research and the thread.
@@ -142,11 +148,13 @@ Run this before the first task in a project. On every later run, read the files 
 - [ ] Row facts carry a link plus the date checked. Inferences say "(my read)".
 - [ ] Evidence exists for the core problem. Without it the row gets closed.
 - [ ] Each draft opens with a sourced detail about that company.
-- [ ] Email below 120 words, chat note two or three lines, a single ask and no more than two approved product lines.
+- [ ] Email below 120 words, chat note two or three lines, a single ask. Email one has one outcome line and no
+  feature. A later message has no more than two approved product lines.
 - [ ] Every email has the opt-out line and a sender identity.
 - [ ] No price, usage cap, customer name, invented figure or hype word.
 - [ ] No personal data outside the CRM.
-- [ ] The body follows the four blocks. The company name first appears in block three. The PS adds a new data point.
+- [ ] The body follows the four blocks. The company name first appears in block three. Email one has no PS.
+  A PS in a later message adds a new data point.
 - [ ] Every follow-up adds one new card. None repeats an earlier touch.
 
 ## Hand-offs

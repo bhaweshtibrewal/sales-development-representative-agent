@@ -18,13 +18,18 @@ Never claim a fact you did not find. If the record is unclear, use the occasiona
 
 1. **Research signal.** One sourced detail about this company. If it could go to any company, rewrite it.
 2. **Market context.** One line on what is happening for companies like them, with a source.
-3. **Credibility.** Who you are and why it is relevant. Your company's name appears here for the first time, not
+3. **Credibility.** Who you are and why it is relevant. In email one this is the outcome line and nothing about features. Your company's name appears here for the first time, not
    earlier.
 4. **One call to action.** One easy question.
 
-Then a **PS** with one new data point, sourced. Never a repeat of the body.
+In email one keep blocks 1 and 2 to one line together when you can: under 120 words is the limit for the whole email.
+
+From the second message on, a **PS** may add one new data point, sourced. Never a repeat of the body. Email one has no PS.
 
 ## The slow reveal
+
+The default is three touches: the first message and two follow-ups. Then the third touch carries the proof and the last
+row together. A fourth touch needs the user to raise the cap.
 
 Each touch tells one new thing, so a prospect who never replies is fully informed by the last touch.
 

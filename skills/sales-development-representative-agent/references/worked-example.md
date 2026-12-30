@@ -13,7 +13,7 @@ Company A sells software that matches supplier invoices to purchase orders. ICP:
 
 Company B evidence: a public job post from last month says "invoices arrive as PDFs and are keyed in by hand".
 
-## First message to Company B (78 words)
+## First message to Company B (67 words)
 
 > Subject: invoice matching at Company B
 >
@@ -21,8 +21,7 @@ Company B evidence: a public job post from last month says "invoices arrive as P
 >
 > Your job post for an accounts payable clerk says invoices arrive as PDFs and are keyed in by hand.
 >
-> Our tool reads supplier invoices and matches them to purchase orders, so your team checks exceptions instead of
-> retyping.
+> We help finance teams spend month end on the few invoices that do not match, instead of retyping all of them.
 >
 > Would a 20-minute call next week be useful? <booking link>
 >
@@ -32,7 +31,8 @@ Company B evidence: a public job post from last month says "invoices arrive as P
 
 ## Follow-ups
 
-Day 4: a short note with a public checklist for month-end matching. Day 11: one line on how exceptions are flagged.
+Day 4: how it works in one line (it reads the PDF and matches it to the purchase order). Day 11: one public figure on
+keying errors with its source, plus the simplest next step.
 No reply after day 11: parked.
 
 ## Replies in the same batch
@@ -52,7 +52,7 @@ The invented prospect has published two expansion announcements in three years, 
 - Block 2: companies opening a second site often run two booking systems for a while (sourced).
 - Block 3: who we are, with our company name for the first time.
 - Block 4: "Worth a 15-minute look next week?"
-- PS: one new public figure on second-site setup time.
+- No PS in email one. The public figure on second-site setup time waits for the second message.
 
 Slow reveal over four touches (cap set by the owner): an outcome hook, how it works in one line, an unnamed proof
 story, then the simplest next step with a graceful way out. No touch repeats another.

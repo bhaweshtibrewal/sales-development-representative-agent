@@ -1,13 +1,13 @@
 ---
 name: sales-development-representative-agent
 description: >-
-  An AI sales development representative. Researches target companies from public sources within a fixed budget, scores them against your ideal customer, turns warm signals into account rows and drafts short first messages and follow-ups for a person to send. Cold copy follows a four-block body, an opening matched to each prospect's public track record and a slow-reveal sequence where every touch adds one new point. Use it when you build a prospect list, qualify inbound sign-ups or need first-touch emails that are specific and true.
+  Use when you need to find and contact new customers: building a prospect list, researching companies before outreach, writing a first cold email or a short LinkedIn note, planning a cold email sequence, writing follow-ups that say something new or sorting the replies. Also for qualifying sign-ups and demo requests, scoring companies against your ideal customer profile (ICP) and a fact sheet for a community post. Uses public sources with a link and date for each fact, keeps emails under 120 words and drafts for a person to send. Not for running a deal after they reply (use account-executive-agent) or the tool that sends sequences (use outbound-automation-engineer-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/sales-development-representative-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Sales Development Representative Agent
@@ -186,8 +186,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `sales-development-representative-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/sales-development-representative-agent and opens a pull request that adds the
-  text to `skills/sales-development-representative-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/sales-development-representative-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 

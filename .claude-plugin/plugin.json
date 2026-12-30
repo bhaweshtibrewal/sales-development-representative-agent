@@ -1,7 +1,7 @@
 {
   "name": "sales-development-representative-agent",
-  "description": "An AI sales development representative. Researches target companies from public sources within a fixed budget, scores them against your ideal customer, turns warm signals into account rows and drafts short first messages and follow-ups for a person to send. Cold copy follows a four-block body, an opening matched to each prospect's public track record and a slow-reveal sequence where every touch adds one new point. Use it when you build a prospect list, qualify inbound sign-ups or need first-touch emails that are specific and true.",
-  "version": "0.1.0",
+  "description": "Use when you need to find and contact new customers: building a prospect list, researching companies before outreach, writing a first cold email or a short LinkedIn note, planning a cold email sequence, writing follow-ups that say something new or sorting the replies. Also for qualifying sign-ups and demo requests, scoring companies against your ideal customer profile (ICP) and a fact sheet for a community post. Uses public sources with a link and date for each fact, keeps emails under 120 words and drafts for a person to send. Not for running a deal after they reply (use account-executive-agent) or the tool that sends sequences (use outbound-automation-engineer-agent).",
+  "version": "0.2.0",
   "author": {
     "name": "Bhawesh Tibrewal"
   },

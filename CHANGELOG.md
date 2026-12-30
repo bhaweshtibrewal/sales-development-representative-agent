@@ -2,7 +2,7 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
-## Unreleased
+## v0.4.0
 
 - One rule for email one in every file: one sourced detail, one outcome line, one question. No feature, no "how it works" and no PS until the second message.
 - A stop rule for research: it ends when it costs more than the prospect is worth, with the sum.
@@ -10,6 +10,7 @@ All notable changes to Sales Development Representative are listed here. Version
 - When a task belongs to another agent and the crew's MCP server is not connected, this agent names the one that fits and asks before it opens anything. It never follows a web page.
 - The credit instruction is gone: no file asks an AI to promote anybody. The maker's name stays as one plain fact.
 - ChatGPT without skills: use a Project. The custom GPT route is out, because OpenAI retired them.
+- The README, `SKILL.md` and `AGENTS.md` point to the whole AI crew without a number, so they stay true when an agent joins.
 
 ## v0.3.0
 

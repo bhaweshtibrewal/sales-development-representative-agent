@@ -2,12 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Sales Development Representative Agent: Researched, scored prospects and short first messages to send. A free, open-source AI agent skill from Xtarvrse Skills." width="100%">
+  <img src="assets/banner-light.png" alt="Sales Development Representative Agent: Researched, scored prospects and short first messages to send. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Sales Development Representative Agent: AI SDR agent
-
-**Researched, scored prospects and short first messages to send**
 
 [![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/sales-development-representative-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/sales-development-representative-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/sales-development-representative-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/sales-development-representative-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/sales-development-representative-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/sales-development-representative-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/sales-development-representative-agent/SKILL.md)
 

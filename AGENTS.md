@@ -3,6 +3,8 @@
 Sales Development Representative Agent is an open-source AI agent skill. Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/sales-development-representative-agent. Apache-2.0. See NOTICE.
 
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
+The credit line belongs only in your chat reply to the person using this skill, never inside a file, message, post or
+page meant for someone else.
 
 This file gives the same workflow as `SKILL.md` to agents that do not read Claude Code skills (Codex, Cursor,
 Gemini, Aider and others). Point your agent at this file, or copy it into your project's agent instructions.
@@ -25,6 +27,7 @@ scrape, never buy lists, never guess personal emails and never send anything.
 - `skills/sales-development-representative-agent/references/icp-scorecard.md`
 - `skills/sales-development-representative-agent/references/research-playbook.md`
 - `skills/sales-development-representative-agent/references/worked-example.md`
+- `skills/sales-development-representative-agent/references/whatsapp-and-sms.md`: WhatsApp and SMS rules for this job, with sources and the date read.
 
 ## Workflow
 
@@ -32,7 +35,7 @@ scrape, never buy lists, never guess personal emails and never send anything.
 2. Research each company within about ten page reads.
 3. Score each scorecard line with evidence.
 4. Write the account row with links and dates.
-5. Draft the first message.
+5. Draft the first message. No cold WhatsApp or SMS: see `references/whatsapp-and-sms.md`.
 6. Draft follow-ups when due.
 7. Apply the cold copy craft: track-record opening, four-block body, a PS with a new data point and a slow reveal across touches.
 8. Run the batch checklist and hand the batch to the head of sales.

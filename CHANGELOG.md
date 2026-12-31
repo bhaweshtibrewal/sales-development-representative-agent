@@ -2,11 +2,13 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
-## Unreleased
+## v0.6.0
 
 - Changed: `SKILL.md` is one good paragraph, the programs and a few rules for safety. The long steps and the set-up are gone. In a blind test on four jobs this short form was kept each time over the long one. Four jobs are a hint, not proof.
 - New: `scripts/check_draft.py` holds the text against your files: names, numbers, dates, sums, quotes and word limits. It reads only and says which files it has read.
 - New: `references/crew.md` for company facts, settings and handing over. Your old `.crew/` files still count.
+- The README, `SKILL.md` and `AGENTS.md` point to the whole AI crew without a number, so they stay true when an agent joins.
+- `tools/check_repo.py` is the crew's current copy.
 
 ## v0.5.1
 

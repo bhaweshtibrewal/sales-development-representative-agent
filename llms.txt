@@ -1,6 +1,6 @@
 # Sales Development Representative Agent
 
-> Sales Development Representative Agent: AI SDR agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It researches target companies from public sources within a fixed budget, scores them against your ideal customer, turns warm signals into account rows and drafts short first messages and. Free under Apache-2.0.
+> Sales Development Representative Agent: AI SDR agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Find the companies that say themselves that they have your problem. Reads the open job posts of up to 25 companies (Greenhouse, Lever, Ashby or a saved page) and shows the sentence in which a company says it does the work by hand, with link and date. No such sentence, no mail. Free under Apache-2.0.
 
 Sales Development Representative Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/sales-development-representative-agent. Apache-2.0. See NOTICE.

@@ -19,7 +19,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 </div>
 
-**Sales Development Representative Agent** is a free, open-source AI agent skill. It researches companies from public sources within a fixed budget, scores fit with evidence and drafts short specific first messages for a person to send. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Sales Development Representative Agent** is a free, open-source AI agent skill. It finds the few companies that say themselves that they have the problem you solve and writes each of them one short mail. You send it. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 **Whom do you write to, and why them?** Companies describe their manual work in public, in their own job posts. This reads the open posts of
 up to 25 companies and shows the sentence:
@@ -73,9 +73,6 @@ A company that does this often gets a different first line from one that is just
 
 **What it won't do:** running a deal after they reply (use the [Account Executive Agent](https://github.com/bhaweshtibrewal/account-executive-agent)) or the tool that sends sequences (use the [Outbound Automation Engineer Agent](https://github.com/bhaweshtibrewal/outbound-automation-engineer-agent)).
 
-**What the script does not see:** It finds the words you give it, in open posts, on three job systems or in a page you saved. It does not see a problem in other words, a closed
-post or a company that is not hiring. No quote is not "no problem".
-
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
@@ -86,6 +83,9 @@ post or a company that is not hiring. No quote is not "no problem".
 5. **How many minutes a company is worth**, from your price and your hour.
 6. **One short true mail for each**, with four examples beside their weak version.
 7. **At most two follow-ups**, each with something new. Replies are sorted with the next step.
+
+**What the script does not see:** It finds the words you give it, in open posts, on three job systems or in a page you saved. It does not see a problem in other words, a closed
+post or a company that is not hiring. No quote is not "no problem".
 
 </details>
 
@@ -163,6 +163,8 @@ The skill loads when a request looks like one of these:
 ## Example prompts
 
 ```text
+I sell a tool that reads supplier invoices. Here are ten companies. Which of them say in their job posts that they do it by hand?
+
 Our ideal customer is mid-size dental groups with three or more clinics. Research five and draft first emails.
 
 Here is this week's sign-up export: <paste>. Turn it into scored account rows.
@@ -215,7 +217,7 @@ mkdir -p ~/.agents/skills && cp -R sales-development-representative-agent/skills
 
 ### What is Sales Development Representative Agent?
 
-Sales Development Representative Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It researches companies from public sources within a fixed budget, scores fit with evidence and drafts short specific first messages for a person to send.
+Sales Development Representative Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It finds the few companies that say themselves that they have the problem you solve and writes each of them one short mail. You send it.
 
 ### Is Sales Development Representative Agent a Claude skill?
 

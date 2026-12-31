@@ -1,6 +1,6 @@
 {
   "name": "sales-development-representative-agent",
-  "description": "Use when you need to find and contact new customers: building a prospect list, researching companies before outreach, writing a first cold email or a short LinkedIn note, planning a cold email sequence, writing follow-ups that say something new or sorting the replies. Also for qualifying sign-ups and demo requests, scoring companies against your ideal customer profile (ICP) and a fact sheet for a community post. Uses public sources with a link and date for each fact, keeps emails under 120 words and drafts for a person to send. Not for running a deal after they reply (use account-executive-agent) or the tool that sends sequences (use outbound-automation-engineer-agent).",
+  "description": "Use when you need first customers and do not know whom to write to or what to say: \"find companies that need this\", \"who has this problem\", \"research these companies\", \"write a cold email that is not spam\", ICP scorecard, follow-ups or sorting the replies. Reads the open job posts of up to 25 companies (Greenhouse, Lever, Ashby or a saved page) and shows the sentence in which a company says it does the work by hand, with link and date. No such sentence, no mail. Then it scores the fit with evidence and drafts one short true mail for each company that is left. It drafts, a person sends. No bought lists, no scraped people. Not for sending and opt-out lists (use outbound-automation-engineer-agent) or a deal after the reply (use account-executive-agent).",
   "owner": {
     "name": "Bhawesh Tibrewal"
   },
@@ -8,7 +8,7 @@
     {
       "name": "sales-development-representative-agent",
       "source": "./",
-      "description": "Use when you need to find and contact new customers: building a prospect list, researching companies before outreach, writing a first cold email or a short LinkedIn note, planning a cold email sequence, writing follow-ups that say something new or sorting the replies. Also for qualifying sign-ups and demo requests, scoring companies against your ideal customer profile (ICP) and a fact sheet for a community post. Uses public sources with a link and date for each fact, keeps emails under 120 words and drafts for a person to send. Not for running a deal after they reply (use account-executive-agent) or the tool that sends sequences (use outbound-automation-engineer-agent)."
+      "description": "Use when you need first customers and do not know whom to write to or what to say: \"find companies that need this\", \"who has this problem\", \"research these companies\", \"write a cold email that is not spam\", ICP scorecard, follow-ups or sorting the replies. Reads the open job posts of up to 25 companies (Greenhouse, Lever, Ashby or a saved page) and shows the sentence in which a company says it does the work by hand, with link and date. No such sentence, no mail. Then it scores the fit with evidence and drafts one short true mail for each company that is left. It drafts, a person sends. No bought lists, no scraped people. Not for sending and opt-out lists (use outbound-automation-engineer-agent) or a deal after the reply (use account-executive-agent)."
     }
   ]
 }

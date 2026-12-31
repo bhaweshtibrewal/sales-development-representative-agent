@@ -2,6 +2,13 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New: `scripts/job_signals.py` reads the open job posts of up to 25 companies and shows the sentence in which a company says that it does the work by hand, with job, date and link. It uses the network: one GET for each company to the public pages of Greenhouse, Lever or Ashby. A saved page works for all others. It reads no people and takes mail addresses and phone numbers out. Tests and invented companies included.
+- New: `references/quote-to-mail.md` has words to search with for twelve kinds of products, what a sentence proves and four mails beside their weak version.
+- Changed: no proof in the company's own words, no mail. `SKILL.md` is written for one person and is shorter.
+- Changed: the set-up asks 3 questions. The checks on GitHub run the tests.
+
 ## v0.4.0
 
 - One rule for email one in every file: one sourced detail, one outcome line, one question. No feature, no "how it works" and no PS until the second message.

@@ -9,11 +9,11 @@ the posts are in `scripts/sample`:
 $ python3 scripts/job_signals.py scripts/sample/companies.csv --say "by hand" --say "spreadsheet"
 Harbour Bikes: 1 post read, 1 sentence
   QUOTE     "You will copy each supplier invoice by hand from the PDF into our ledger, about 60 a week."
-            harbour-bikes, no date, harbour-bikes.txt
+            "harbour-bikes", no date, harbour-bikes.txt
 Nordlicht Labs: 1 post read, 0 sentences
 Tally & Sons: 1 post read, 1 sentence
   QUOTE     "You keep the orders of 30 shops in one spreadsheet and send it to the warehouse every evening."
-            tally-and-sons, no date, tally-and-sons.txt
+            "tally-and-sons", no date, tally-and-sons.txt
 NOT READ  Pine Street Clinic: no job page
 
 3 companies and 3 posts read, 2 with a quote: Harbour Bikes, Tally & Sons. 1 not read.

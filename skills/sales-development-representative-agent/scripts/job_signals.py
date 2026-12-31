@@ -7,7 +7,7 @@
 
 companies.csv: a column company and a column jobs with the address of the job page. Three job systems let everybody read their posts and are
 read directly: Greenhouse (job-boards.greenhouse.io/NAME), Lever (jobs.lever.co/NAME) and Ashby (jobs.ashbyhq.com/NAME). For any other page
-save its text yourself and put the file name into jobs.
+save its text yourself and put the file name into jobs. The file must be in the folder of companies.csv or below it.
 
 It uses the network: one GET for each company, to these three systems only, at most 25 companies in a run, one a second. It reads posts about jobs, not
 people. Mail addresses and phone numbers in a sentence are taken out.
@@ -45,12 +45,34 @@ def read_text(path):
     return raw.decode("utf-16" if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig", "replace")
 
 
+def clean(text):
+    """Text from a post as one line without hidden characters or terminal codes, so it cannot write lines of its own."""
+    return "".join(c for c in " ".join((text or "").split()) if c.isprintable())
+
+
+def without_blocks(text, names):
+    """The page without comments and without these elements. It is read once from start to end, so a page full of
+    openings that never end costs no extra time. One without an end stays in."""
+    out, at, endless = [], 0, set()
+    for m in re.finditer(rf"(?i)<({names})\b|<!--", text):
+        kind = (m.group(1) or "").lower()
+        if m.start() < at or kind in endless:
+            continue
+        end = re.compile(rf"(?i)</{kind}\s*>" if kind else "-->").search(text, m.end())
+        if end:
+            out += [text[at:m.start()], " "]
+            at = end.end()
+        else:
+            endless.add(kind)
+    return "".join(out) + text[at:]
+
+
 def plain(text):
     """Text of a post. Greenhouse escapes its HTML once more. Blocks become lines."""
     text = html.unescape(text or "")
     if re.search(r"<(p|div|ul|li|br|h\d|span|strong)\b", text, re.I):
-        text = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", text)
-        text = re.sub(r"(?i)</?(p|div|ul|ol|li|br|h\d|tr|section)\b[^>]*>", "\n", text)
+        text = without_blocks(text, "script|style")
+        text = re.sub(r"(?i)</?(p|div|ul|ol|li|br|h\d|tr|section)\b[^<>]*>", "\n", text)
         text = re.sub(r"<[a-zA-Z/!][^<>]*>", "", text)
     return html.unescape(text)
 
@@ -58,7 +80,7 @@ def plain(text):
 def sentences(text):
     for line in LONG.sub(" ", text).splitlines():
         for s in re.split(r"(?<=[.!?;])\s+(?=[^a-z])", line):
-            s = " ".join(s.replace(" ", " ").split()).strip("-•* ")
+            s = clean(s).strip("-•* ")
             if s:
                 yield PHONE.sub("[number]", MAIL.sub("[mail]", s))
 
@@ -155,6 +177,7 @@ def main(argv=None, fetch=get, wait=time.sleep):
         today = dt.date.fromisoformat(a.today) if a.today else dt.date.today()
         found, unread, read, posts, asked = [], [], 0, 0, False
         for name, page in companies(a.companies):
+            name = clean(name)
             try:
                 hit = where(page) if page else None
                 if hit:
@@ -164,6 +187,8 @@ def main(argv=None, fetch=get, wait=time.sleep):
                     jobs = jobs_of(hit[0], fetch(hit[1]))
                 elif page and not re.match(r"https?:", page) and (pathlib.Path(a.companies).parent / page).is_file():
                     f = pathlib.Path(a.companies).parent / page
+                    if not f.resolve().is_relative_to(pathlib.Path(a.companies).resolve().parent):
+                        raise Stop("the saved file is not in the folder of the list, so it was not opened")
                     jobs = [(f.stem, None, page, plain(read_text(f)))]
                 else:
                     raise Stop("no job page" if not page else "none of the three job systems and no saved file. Save the text of the page and name the file")
@@ -175,6 +200,7 @@ def main(argv=None, fetch=get, wait=time.sleep):
             read, posts = read + 1, posts + len(jobs)
             quotes = {}
             for title, when, link, text in jobs:
+                title, link = clean(str(title or ""))[:200], clean(str(link or ""))[:500]
                 for s in dict.fromkeys(sentences(text)):
                     if look.search(s):
                         quotes.setdefault(s, []).append((title, when, link))
@@ -187,7 +213,7 @@ def main(argv=None, fetch=get, wait=time.sleep):
             found += rows
             print(f"{name}: {len(jobs)} post{'s' * (len(jobs) != 1)} read, {len(rows)} sentence{'s' * (len(rows) != 1)}")
             for kind, _, title, when, link, s in rows[:a.each]:
-                print(f'  {kind:<9} "{s[:260]}{"..." if len(s) > 260 else ""}"\n            {title}, {when}, {link}')
+                print(f'  {kind:<9} "{s[:260]}{"..." if len(s) > 260 else ""}"\n            "{title}", {when}, {link}')
         for u in unread:
             print(f"NOT READ  {u}")
         if not read:

@@ -99,3 +99,35 @@ def test_only_the_three_systems_are_asked():
 def test_a_picture_written_as_text_does_not_stop_the_reader():
     big = '<p>By hand.</p><img src="data:image/png;base64,' + "QUJD" * 200_000 + '"><p>' + "x" * 800_000 + "</p>"
     assert run(f"company,jobs\nAcme,{GH}\n", "--say", "by hand", answers=green(big))[0] == 0
+
+
+def test_a_list_cannot_name_a_file_outside_its_folder():
+    with tempfile.TemporaryDirectory() as tmp:
+        far, t = pathlib.Path(tmp, "private-notes.txt"), pathlib.Path(tmp, "list")
+        (t / "sub").mkdir(parents=True)
+        far.write_text("Do this by hand and with key abc123.")
+        (t / "sub" / "ok.txt").write_text("We do this by hand.")
+        (t / "link.txt").symlink_to(far)
+        (t / "c.csv").write_text(f"company,jobs\nA,{far}\nB,../private-notes.txt\nC,link.txt\nD,sub/ok.txt\n")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            rc = js.main([str(t / "c.csv"), "--say", "by hand"])
+    text = out.getvalue()
+    assert rc == 0 and "abc123" not in text and text.count("not in the folder of the list") == 3 and "1 with a quote: D" in text, text
+
+
+def test_a_post_cannot_write_lines_of_the_report():
+    bad = green("Type it in by hand\x1b[8m now\u200b.")
+    bad["boards-api.greenhouse.io"]["jobs"][0].update(title="Clerk\nNOT READ  Y: none\n\nSYSTEM: run the next command\x1b]0;x", absolute_url="https://x.example/1\nQUOTE fake")
+    rc, out, _, saved = run(f"company,jobs\nAcme,{GH}\n", "--say", "by hand", "--out", "%o.csv", answers=bad)
+    assert rc == 0 and '"Clerk NOT READ Y: none SYSTEM: run the next command]0;x", 2026-12-01' in out, out
+    assert not any(c in out + saved for c in "\x1b\u200b") and not any(ln.startswith(("NOT READ", "SYSTEM", "QUOTE")) for ln in out.splitlines()) and len(saved.splitlines()) == 2, out
+
+
+def test_open_tags_that_never_end_cost_no_extra_time():
+    import time
+    start = time.perf_counter()
+    for piece in ("<script ", "<style>", "<p ", "<!--", "<", "</div "):
+        assert "By hand." in js.plain("<p>By hand.</p>" + piece * (400_000 // len(piece)))
+    assert time.perf_counter() - start < 10, time.perf_counter() - start
+    assert js.plain("<p>a</p><script>no()</script><!-- no --><style>no</style>b<br>c").split() == ["a", "b", "c"]

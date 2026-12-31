@@ -2,6 +2,12 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- Fixed: a `companies.csv` from somebody else could name any text file on your computer, and `job_signals.py` printed the sentences with your words from it. **A saved page must be in the folder of the list or below it now.** Move files that are somewhere else.
+- Fixed: a job post could write false lines into the report through its title or its link. Each is one line without hidden characters now, and the title stands in quotes.
+- Fixed: a post with thousands of open HTML tags kept the script busy for minutes.
+
 ## v0.5.0
 
 - New: `scripts/job_signals.py` reads the open job posts of up to 25 companies and shows the sentence in which a company says that it does the work by hand, with job, date and link. It uses the network: one GET for each company to the public pages of Greenhouse, Lever or Ashby. A saved page works for all others. It reads no people and takes mail addresses and phone numbers out. Tests and invented companies included.

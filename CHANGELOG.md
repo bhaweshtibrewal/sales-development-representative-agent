@@ -2,6 +2,11 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
+## v0.6.1
+
+- The page has a new title: "Sales Development Representative: find companies that need what you sell". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+
 ## v0.6.0
 
 - Changed: `SKILL.md` is one good paragraph, the programs and a few rules for safety. The long steps and the set-up are gone. In a blind test on four jobs this short form was kept each time over the long one. Four jobs are a hint, not proof.

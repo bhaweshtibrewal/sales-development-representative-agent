@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Sales Development Representative Agent: Researched, scored prospects and short first messages to send. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Sales Development Representative Agent: Find the companies that say themselves that they have your problem. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Sales Development Representative Agent: AI SDR agent
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a line in a company's public job post, then the short first email built on it." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of job_signals.py on invented companies: two of four say in a job post that they do the work by hand or in a spreadsheet." width="100%"></picture></p>
 
 </div>
 
@@ -39,9 +39,17 @@ Lever or Ashby. It reads posts and not people. It takes mail addresses and phone
 
 ## What it does
 
+<h3>One mail from their own sentence</h3>
+
+<img align="right" src="assets/row-1.svg" alt="One mail from their own sentence: quoted from the worked example" width="470">
+
+The first line is what they wrote themselves, so it could not go to anybody else.
+
+<br clear="all">
+
 <h3>It drops companies that do not fit</h3>
 
-<img align="right" src="assets/row-1.svg" alt="It drops companies that do not fit: quoted from the worked example" width="470">
+<img align="right" src="assets/row-2.svg" alt="It drops companies that do not fit: quoted from the worked example" width="470">
 
 A high score without proof of the problem is still a no, so you write to fewer and better prospects.
 
@@ -49,29 +57,21 @@ A high score without proof of the problem is still a no, so you write to fewer a
 
 <h3>Follow-ups that add something</h3>
 
-<img align="right" src="assets/row-2.svg" alt="Follow-ups that add something: quoted from the worked example" width="470">
+<img align="right" src="assets/row-3.svg" alt="Follow-ups that add something: quoted from the worked example" width="470">
 
-Each message brings one new point. If there is nothing new to say, it does not send one.
+At most two, each with one new point. If there is nothing new to say, it does not send one.
 
 <br clear="all">
 
 <h3>Replies sorted the same day</h3>
 
-<img align="right" src="assets/row-3.svg" alt="Replies sorted the same day: quoted from the worked example" width="470">
+<img align="right" src="assets/row-4.svg" alt="Replies sorted the same day: quoted from the worked example" width="470">
 
 Interested, not now or stop: each gets its own next step and a no is final.
 
 <br clear="all">
 
-<h3>The opening matches their record</h3>
-
-<img align="right" src="assets/row-4.svg" alt="The opening matches their record: quoted from the worked example" width="470">
-
-A company that does this often gets a different first line from one that is just starting.
-
-<br clear="all">
-
-**What it won't do:** running a deal after they reply (use the [Account Executive Agent](https://github.com/bhaweshtibrewal/account-executive-agent)) or the tool that sends sequences (use the [Outbound Automation Engineer Agent](https://github.com/bhaweshtibrewal/outbound-automation-engineer-agent)).
+**What it won't do:** sending and opt-out lists (use the [Outbound Automation Engineer Agent](https://github.com/bhaweshtibrewal/outbound-automation-engineer-agent)) or a deal after the reply (use the [Account Executive Agent](https://github.com/bhaweshtibrewal/account-executive-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
@@ -86,6 +86,20 @@ A company that does this often gets a different first line from one that is just
 
 **What the script does not see:** It finds the words you give it, in open posts, on three job systems or in a page you saved. It does not see a problem in other words, a closed
 post or a company that is not hiring. No quote is not "no problem".
+
+</details>
+
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
+
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/sales-development-representative-agent
+cd sales-development-representative-agent/skills/sales-development-representative-agent
+python3 scripts/job_signals.py scripts/sample/companies.csv --say "by hand" --say "spreadsheet"
+```
 
 </details>
 

@@ -2,6 +2,12 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
+## Unreleased
+
+- Changed: `SKILL.md` is one good paragraph, the programs and a few rules for safety. The long steps and the set-up are gone. In a blind test on four jobs this short form was kept each time over the long one. Four jobs are a hint, not proof.
+- New: `scripts/check_draft.py` holds the text against your files: names, numbers, dates, sums, quotes and word limits. It reads only and says which files it has read.
+- New: `references/crew.md` for company facts, settings and handing over. Your old `.crew/` files still count.
+
 ## v0.5.1
 
 - Fixed: a `companies.csv` from somebody else could name any text file on your computer, and `job_signals.py` printed the sentences with your words from it. **A saved page must be in the folder of the list or below it now.** Move files that are somewhere else.

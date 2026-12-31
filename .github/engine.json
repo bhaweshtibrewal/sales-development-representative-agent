@@ -1,0 +1,13 @@
+{
+  "note": "Shared parts of the crew. Change them in the engine, not here.",
+  "parts": {
+    "crew": {
+      "version": "1.0.0",
+      "sha256": "dd9b4a5337cc6f66c9cabb1390eafcb7da7fcfb17495194c0fd6ffb94809918f"
+    },
+    "check_draft": {
+      "version": "2.2.1",
+      "sha256": "1a764861f62b13f50474d75cd5937e8b15a6ef10545671b1a5dd5aa63b5bcaa2"
+    }
+  }
+}

@@ -32,7 +32,7 @@ from urllib.parse import quote, urlsplit
 
 MOST = 25
 MAIL = re.compile(r"[^\s@<>()]{1,64}@[^\s@<>()]{1,200}\.\w+")
-LONG = re.compile(r"\S{200,}")  # a picture written as text. It would keep the search busy for minutes
+LONG = re.compile(r"[!-~]{200,}")  # a picture written as text. It would keep the search busy for minutes
 PHONE = re.compile(r"\+?\d(?:[\s().-]?\d){8,}")
 
 
@@ -72,14 +72,15 @@ def plain(text):
     text = html.unescape(text or "")
     if re.search(r"<(p|div|ul|li|br|h\d|span|strong)\b", text, re.I):
         text = without_blocks(text, "script|style")
-        text = re.sub(r"(?i)</?(p|div|ul|ol|li|br|h\d|tr|section)\b[^<>]*>", "\n", text)
+        text = re.sub(r"[\r\n]+", " ", text)  # in HTML a line break is only a space
+        text = re.sub(r"(?i)</?(p|div|ul|ol|li|br|h\d|tr|td|th|dt|dd|section)\b[^<>]*>", "\n", text)
         text = re.sub(r"<[a-zA-Z/!][^<>]*>", "", text)
     return html.unescape(text)
 
 
 def sentences(text):
     for line in LONG.sub(" ", text).splitlines():
-        for s in re.split(r"(?<=[.!?;])\s+(?=[^a-z])", line):
+        for s in re.split(r"(?<=[.!?;])\s+(?=[^a-z])|(?<=[。！？])", line):
             s = clean(s).strip("-•* ")
             if s:
                 yield PHONE.sub("[number]", MAIL.sub("[mail]", s))
@@ -149,12 +150,17 @@ def companies(path):
     return out
 
 
+# Scripts that put no space between words: there a word may start anywhere.
+NO_SPACES = re.compile("[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]")
+
+
 def finder(words):
     """Words match in any case and over any space or hyphen. An ending may follow: spreadsheet finds spreadsheets."""
-    parts = [r"[\s -]+".join(re.escape(p) for p in re.split(r"[\s-]+", w.strip()) if p) for w in words if w.strip(" -")]
+    parts = [("" if NO_SPACES.match(w.strip()) else r"(?<!\w)") + r"[\s \u2010\u2011-]+".join(re.sub("['\u2019]", "['\u2019]", re.escape(p)) for p in re.split(r"[\s\u2010\u2011-]+", w.strip()) if p)
+             for w in words if w.strip(" -")]
     if not parts:
         raise Stop('give the words of the problem: --say "by hand"')
-    return re.compile(r"(?<!\w)(?:" + "|".join(parts) + r")", re.I)
+    return re.compile("|".join(parts), re.I)
 
 
 def guard(v):

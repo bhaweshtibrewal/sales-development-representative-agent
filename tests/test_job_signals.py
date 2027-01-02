@@ -131,3 +131,31 @@ def test_open_tags_that_never_end_cost_no_extra_time():
         assert "By hand." in js.plain("<p>By hand.</p>" + piece * (400_000 // len(piece)))
     assert time.perf_counter() - start < 10, time.perf_counter() - start
     assert js.plain("<p>a</p><script>no()</script><!-- no --><style>no</style>b<br>c").split() == ["a", "b", "c"]
+
+
+# Sweep of 2 January 2027: sentences that were there and not found.
+def found(text, *say, name="a.html"):
+    code, out, *_ = run("company,jobs\nAcme," + name + "\n", *[x for s in say for x in ("--say", s)], files={name: text})
+    return code, out
+
+
+def test_a_line_break_inside_a_paragraph_is_a_space():
+    code, out = found("<div><p>You will copy orders by\n  hand into our system.</p>\n<p>Next one.</p></div>", "by hand")
+    assert code == 0 and '"You will copy orders by hand into our system."' in out, out
+
+
+def test_cells_of_a_table_are_not_glued_together():
+    code, out = found("<div><table><tr><td>Tools</td><td>Spreadsheet</td></tr></table></div>", "spreadsheet")
+    assert code == 0 and "ToolsSpreadsheet" not in out, out
+
+
+def test_a_curly_apostrophe_and_a_hard_hyphen():
+    assert found("We don’t have a system yet.", "don't have a system", name="a.txt")[0] == 0
+    assert found("You re‑key orders.", "re-key", name="a.txt")[0] == 0
+
+
+def test_a_language_without_spaces():
+    text = "我们的团队每天手工录入订单。"
+    assert found(text, "手工", name="a.txt")[0] == 0
+    assert found(text * 20, "手工", name="a.txt")[0] == 0
+    assert found("Ask Ashby handlers.", "hand", "by hand", name="a.txt")[0] == 0 and found("We like offhand talk.", "hand", name="a.txt")[0] == 1

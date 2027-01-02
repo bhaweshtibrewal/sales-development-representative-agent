@@ -2,6 +2,15 @@
 
 All notable changes to Sales Development Representative are listed here. Versions follow semantic versioning.
 
+## v0.6.3
+
+Companies that came out with no sentence before can have one now.
+
+- Fixed: `job_signals.py` cut a sentence where the source of a web page had a line break, so "by hand" over two lines was not found and the report said 0 sentences.
+- Fixed: the cells of a table were glued into one word (ToolsSpreadsheet), so the word in the second cell was not found.
+- Fixed: your "don't" did not match the curly apostrophe of a post. Your "re-key" did not match a hyphen that never breaks.
+- Fixed: words in Chinese, Japanese and Thai were only found at the start of a sentence. Long lines in these languages were left out without a word.
+
 ## v0.6.2
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

@@ -1,7 +1,7 @@
 {
   "name": "sales-development-representative-agent",
   "description": "Use when you need first customers and do not know whom to write to or what to say: \"find companies that need this\", \"who has this problem\", \"research these companies\", \"write a cold email that is not spam\", ICP scorecard, follow-ups or sorting the replies. Reads the open job posts of up to 25 companies (Greenhouse, Lever, Ashby or a saved page) and shows the sentence in which a company says it does the work by hand, with link and date. No such sentence, no mail. Then it scores the fit with evidence and drafts one short true mail for each company that is left. It drafts, a person sends. No bought lists, no scraped people. Not for sending and opt-out lists (use outbound-automation-engineer-agent) or a deal after the reply (use account-executive-agent).",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "author": {
     "name": "Bhawesh Tibrewal"
   },

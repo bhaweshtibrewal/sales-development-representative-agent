@@ -1,5 +1,5 @@
 {
-  "description": "Sales Development Representative Agent: AI SDR agent, a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It researches target companies from public sources within a fixed budget, scores them against your ideal customer. Apache-2.0.",
+  "description": "Sales Development Representative Agent: AI SDR agent, a free, open-source AI agent skill for any AI assistant or agent. It researches target companies from public sources within a fixed budget, scores them against your ideal customer. Apache-2.0.",
   "homepage": "https://bhaweshtibrewal.com/ai-agents/sales-development-representative-agent/",
   "topics": [
     "sdr",
@@ -12,16 +12,13 @@
     "outbound",
     "b2b-sales",
     "agent-skills",
-    "claude-skills",
-    "claude-code-skill",
     "open-source",
-    "codex-skills",
-    "chatgpt-skills",
-    "gemini-skills",
-    "cursor-skills",
-    "copilot-skills",
     "ai-agent-skills",
-    "xtarvrse"
+    "xtarvrse",
+    "ai-assistant",
+    "agent-skill",
+    "skill-md",
+    "ai-coding-agent"
   ],
   "social_preview": "assets/social-preview.png"
 }

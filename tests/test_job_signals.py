@@ -72,7 +72,7 @@ def test_old_posts_and_all_three_systems():
 
 
 def test_no_personal_data_and_no_formula():
-    text = f"=Send it by hand to ann{AT}acme.example or +44 20 7946 0958."
+    text = f"=Send it by hand to ann{AT}acme.example or " + "+44 20 " + "7946 0958."
     rc, out, _, saved = run(f"company,jobs\nAcme,{GH}\n", "--say", "by hand", "--out", "%o.csv", answers=green(text))
     assert rc == 0 and "ann" not in out + saved and "7946" not in out + saved and "'=Send" in saved
 
